@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Survivor</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"
+    />
+
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="main">
+      <!-- Navbar -->
+      <nav
+        class="navbar navbar-expand-lg navbar-dark custom-navbar animate__animated animate__fadeInDown"
+      >
+        <div class="container">
+          <a class="navbar-brand d-flex align-items-center" href="#">
+            <img
+              src="./logo/survivor-logo.png"
+              alt="Logo"
+              width="40"
+              height="40"
+              class="me-2 animate__animated animate__fadeInLeft"
+            />
+            <span class="fs-4">Survivor</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarNav"
+          >
+            <ul class="navbar-nav align-items-lg-center gap-3">
+              <li class="nav-item">
+                <a class="nav-link active" href="#">Home</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Donate</a></li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Campaign</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="./about.html">About</a>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="#">Story</a></li>
+              <li class="nav-item">
+                <button
+                  class="btn btn-outline-light ms-lg-3"
+                  onclick="location.href='./signin.html'"
+                >
+                  Login
+                </button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Carousel -->
+      <div
+        id="carouselExampleCaptions"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="0"
+            class="active"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide-to="2"
+            aria-label="Slide 3"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2070&auto=format&fit=crop"
+              class="d-block w-100 setImg"
+              alt="..."
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h1>Emergency <span class="pink">Food</span> Ration</h1>
+              <p class="pera">
+                In the most difficult hunger crises, the right meal at the right
+                time can mean the difference between life and death.
+              </p>
+              <button class="donate_btn">Donate</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1609139027234-57570f43f692?w=600&auto=format&fit=crop"
+              class="d-block w-100 setImg"
+              alt="..."
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h1><span class="pink">Settled</span> Homeless</h1>
+              <p class="pera">Committed to restoring broken lives...</p>
+              <button class="donate_btn">Donate</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img
+              src="https://images.unsplash.com/photo-1619025873875-59dfdd2bbbd6?q=80&w=1974&auto=format&fit=crop"
+              class="d-block w-100 setImg"
+              alt="..."
+            />
+            <div class="carousel-caption d-none d-md-block">
+              <h1><span class="pink">Medical</span> Emergency</h1>
+              <p class="pera">
+                Cry for help by the needy often goes unheard...
+              </p>
+              <button class="donate_btn">Donate</button>
+            </div>
+          </div>
+        </div>
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselExampleCaptions"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <!-- Top Campaign -->
+      <div class="camp_heading">
+        <div class="camp_n">
+          <h1>Top Campaign</h1>
+        </div>
+      </div>
+      <div class="container main2">
+        <div class="top_camp">
+          <div class="card_custom">
+            <img src="./images/TREE-PLANTATION.jpg" alt="tree" />
+            <h3>Tree Plantation</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+          </div>
+          <div class="card_custom">
+            <img src="./images/TREE-PLANTATION.jpg" alt="tree" />
+            <h3>Tree Plantation</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+          </div>
+          <div class="card_custom">
+            <img src="./images/TREE-PLANTATION.jpg" alt="tree" />
+            <h3>Tree Plantation</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit...</p>
+          </div>
+        </div>
+        <button>View More</button>
+      </div>
+
+      <!-- Swiper for stories -->
+      <div class="Swiper_n">
+        <h1>Our Story</h1>
+      </div>
+      <div class="top_story">
+        <section class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <!-- Slide 1 -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card_image">
+                  <img src="./images/TREE-PLANTATION.jpg" alt="" />
+                </div>
+                <div class="card_content">
+                  <span class="card_title">Health Worker</span>
+                  <span class="card_name">Rose de</span>
+                  <p class="card_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit...
+                  </p>
+                  <button class="card_btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card_image">
+                  <img src="./images/TREE-PLANTATION.jpg" alt="" />
+                </div>
+                <div class="card_content">
+                  <span class="card_title">Health Worker</span>
+                  <span class="card_name">Rose de</span>
+                  <p class="card_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit...
+                  </p>
+                  <button class="card_btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card_image">
+                  <img src="./images/TREE-PLANTATION.jpg" alt="" />
+                </div>
+                <div class="card_content">
+                  <span class="card_title">Health Worker</span>
+                  <span class="card_name">Rose de</span>
+                  <p class="card_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit...
+                  </p>
+                  <button class="card_btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card_image">
+                  <img src="./images/TREE-PLANTATION.jpg" alt="" />
+                </div>
+                <div class="card_content">
+                  <span class="card_title">Health Worker</span>
+                  <span class="card_name">Rose de</span>
+                  <p class="card_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit...
+                  </p>
+                  <button class="card_btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card_image">
+                  <img src="./images/TREE-PLANTATION.jpg" alt="" />
+                </div>
+                <div class="card_content">
+                  <span class="card_title">Health Worker</span>
+                  <span class="card_name">Rose de</span>
+                  <p class="card_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit...
+                  </p>
+                  <button class="card_btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <!-- Repeat slides -->
+            <div class="swiper-slide">
+              <div class="card">
+                <div class="card_image">
+                  <img src="./images/TREE-PLANTATION.jpg" alt="" />
+                </div>
+                <div class="card_content">
+                  <span class="card_title">Health Worker</span>
+                  <span class="card_name">Rose de</span>
+                  <p class="card_text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit...
+                  </p>
+                  <button class="card_btn">View More</button>
+                </div>
+              </div>
+            </div>
+            <!-- Add more slides as needed -->
+          </div>
+        </section>
+      </div>
+      <div id="footer-container" class="mt-5"></div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Swiper config -->
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        loop: true,
+        autoplay: {
+          delay: 2000,
+          disableOnInteraction: false,
+        },
+        effect: "coverflow",
+        grabCursor: true,
+        centeredSlides: true,
+        slidesPerView: "2",
+        spaceBetween: 50,
+        coverflowEffect: {
+          rotate: 0,
+          stretch: 0,
+          depth: 300,
+          modifier: 5,
+          slideShadows: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+      });
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      // Fetch the footer.html file and insert it into the div with id 'footer-container'
+      fetch("footer.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("footer-container").innerHTML = data;
+        })
+        .catch((error) => console.error("Error loading the footer:", error));
+    </script>
+  </body>
+</html>
